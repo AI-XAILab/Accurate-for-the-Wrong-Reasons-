@@ -1,0 +1,45 @@
+{
+  "_comment": "Smoke test on synthetic data. Numbers produced with this config must never appear in the paper.",
+  "out_dir": "results_synthetic",
+  "seeds": [0, 1],
+  "ablation_seeds": [0],
+  "tasks": ["binary", "multi"],
+  "main_regime": "clean",
+  "main_screening": "mi",
+  "run_full_regime": true,
+  "run_no_screening": true,
+  "run_alt_split": true,
+  "run_e2e": true,
+  "run_leak_test": true,
+  "explainer": {
+    "n_explain": 40,
+    "background": 8,
+    "n_permutations": 4,
+    "n_random_orders": 3,
+    "top_k": 5,
+    "noise_levels": [0.01, 0.05, 0.1],
+    "bootstrap": 50,
+    "delta": 0.5,
+    "min_class_recall": 90.0,
+    "weight_draws": 200,
+    "cum_importance": 0.99,
+    "min_keep_frac": 0.8,
+    "allow_xgb_fallback": true
+  },
+  "datasets": [
+    {
+      "name": "SYNTH",
+      "path": "data/synthetic/synth.csv",
+      "binary_label": "Label",
+      "benign_values": ["Benign"],
+      "attack_label": "Attack Type",
+      "label_leak_columns": ["Attack Tool"],
+      "drop_columns": [],
+      "shortcut_columns": ["Seq", "sTtl", "StartTime"],
+      "split": "random",
+      "alt_split": {"split": "time", "time_column": "StartTime"},
+      "max_rows": null,
+      "min_class_count": 30
+    }
+  ]
+}

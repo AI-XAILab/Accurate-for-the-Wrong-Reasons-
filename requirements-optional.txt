@@ -1,0 +1,4 @@
+# optional extras: XGBoost candidate, TreeSHAP agreement check, LightGBM screening
+xgboost>=2.0
+shap>=0.45   # exact TreeSHAP in experiments/estimator_check.py
+lightgbm>=4.0

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "QXAIF: Shortcut-Aware, Explanation-Quality-Aware Model Selection for 5G/B5G Intrusion Detection"
+type: software
+authors:
+  - family-names: Nezhadsistani
+    given-names: Nasim
+    affiliation: "Communication Systems Group, Department of Informatics, University of Zurich"
+  - family-names: Stiller
+    given-names: Burkhard
+    affiliation: "Communication Systems Group, Department of Informatics, University of Zurich"
+  - family-names: Bozorgchenani
+    given-names: Arash
+    affiliation: "School of Computer Science, University of Leeds"
+repository-code: "https://github.com/AI-XAILab/QXAIF"
+license: MIT
+version: 2.0.0
+date-released: 2026-12-04
+keywords:
+  - explainable AI
+  - intrusion detection
+  - 5G
+  - model selection
+  - shortcut learning
+  - Shapley values

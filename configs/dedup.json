@@ -1,0 +1,137 @@
+{
+  "_comment": "Sensitivity study 'dedup' (Section 6 of the paper).",
+  "out_dir": "results_dedup",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ablation_seeds": [],
+  "tasks": [
+    "binary",
+    "multi"
+  ],
+  "main_regime": "clean",
+  "main_screening": "mi",
+  "run_full_regime": false,
+  "run_no_screening": false,
+  "run_e2e": false,
+  "run_leak_test": false,
+  "explainer": {
+    "n_explain": 200,
+    "background": 8,
+    "n_permutations": 8,
+    "n_random_orders": 5,
+    "top_k": 5,
+    "noise_levels": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "bootstrap": 300,
+    "delta": 0.5,
+    "min_class_recall": 90.0,
+    "weight_draws": 2000,
+    "cum_importance": 0.99,
+    "min_keep_frac": 0.8,
+    "allow_xgb_fallback": false
+  },
+  "datasets": [
+    {
+      "name": "5G-NIDD",
+      "path": "data/5G-NIDD.csv",
+      "binary_label": "Label",
+      "benign_values": [
+        "Benign"
+      ],
+      "attack_label": "Attack Type",
+      "label_leak_columns": [
+        "Attack Tool"
+      ],
+      "drop_columns": [
+        "Unnamed: 0",
+        "SrcAddr",
+        "DstAddr"
+      ],
+      "shortcut_columns": [
+        "Seq",
+        "Offset",
+        "sTtl",
+        "dTtl",
+        "sHops",
+        "dHops",
+        "SrcTCPBase",
+        "DstTCPBase",
+        "Sport",
+        "Dport",
+        "sVid",
+        "dVid",
+        "StartTime",
+        "LastTime"
+      ],
+      "split": "random",
+      "alt_split": {
+        "split": "time",
+        "time_column": "StartTime"
+      },
+      "max_rows": 200000,
+      "min_class_count": 30,
+      "min_non_null": 0.5,
+      "dedup": true
+    },
+    {
+      "name": "5GC-PFCP",
+      "path": "data/5GC_PFCP.csv",
+      "binary_label": "Label",
+      "benign_values": [
+        "Normal"
+      ],
+      "attack_label": "Label",
+      "label_leak_columns": [],
+      "drop_columns": [
+        "Src IP",
+        "Dst IP"
+      ],
+      "shortcut_columns": [
+        "Src Port",
+        "Dst Port",
+        "Flow ID",
+        "Timestamp"
+      ],
+      "split": "random",
+      "alt_split": {
+        "split": "time",
+        "time_column": "Timestamp"
+      },
+      "max_rows": null,
+      "min_class_count": 30,
+      "min_non_null": 0.5,
+      "dedup": true
+    },
+    {
+      "name": "5GAD",
+      "path": "data/5GAD.csv",
+      "binary_label": "label",
+      "benign_values": [
+        "normal"
+      ],
+      "attack_label": "attack_type",
+      "label_leak_columns": [],
+      "drop_columns": [
+        "src_ip",
+        "dst_ip"
+      ],
+      "shortcut_columns": [
+        "src_port",
+        "ip_ttl"
+      ],
+      "split": "random",
+      "alt_split": null,
+      "max_rows": null,
+      "min_class_count": 30,
+      "min_non_null": 0.5,
+      "dedup": true
+    }
+  ],
+  "run_alt_split": false
+}
