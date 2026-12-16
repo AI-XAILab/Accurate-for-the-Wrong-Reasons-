@@ -1,4 +1,4 @@
-# Shortcut-Aware, Explanation-Quality-Aware Model Selection for 5G/B5G Intrusion Detection
+# Shortcut-Awareness and Explanation Quality in 5G Intrusion Detection
 
 
 QXAIF selects among candidate intrusion detectors by **explanation quality within an
