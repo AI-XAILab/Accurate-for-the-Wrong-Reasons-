@@ -1,4 +1,4 @@
-# QXAIF — Shortcut-Aware, Explanation-Quality-Aware Model Selection for 5G/B5G Intrusion Detection
+# Shortcut-Aware, Explanation-Quality-Aware Model Selection for 5G/B5G Intrusion Detection
 
 [![tests](https://github.com/AI-XAILab/QXAIF/actions/workflows/tests.yml/badge.svg)](https://github.com/AI-XAILab/QXAIF/actions/workflows/tests.yml)
 
