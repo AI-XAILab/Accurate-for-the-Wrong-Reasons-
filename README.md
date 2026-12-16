@@ -1,6 +1,6 @@
 # Shortcut-Aware, Explanation-Quality-Aware Model Selection for 5G/B5G Intrusion Detection
 
-[![tests](https://github.com/AI-XAILab/QXAIF/actions/workflows/tests.yml/badge.svg)](https://github.com/AI-XAILab/QXAIF/actions/workflows/tests.yml)
+[![tests](https://github.com/AI-XAILab/QXAIF/actions/workflows/tests.yml/badge.svg)](https://github.com/AI-XAILab/Accurate-for-the-Wrong-Reasons-/actions/workflows/tests.yml)
 
 QXAIF selects among candidate intrusion detectors by **explanation quality within an
 explicit detection-performance tolerance**. It
