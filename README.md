@@ -79,7 +79,7 @@ duplicates) is unaffected by every variation.
 ## Installation
 
 ```bash
-git clone https://github.com/AI-XAILab/QXAIF.git
+git clone https://github.com/AI-XAILab/Accurate-for-the-Wrong-Reasons-.git
 cd QXAIF
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -125,7 +125,7 @@ Runs are deterministic given the seeds: a complete re-run reproduces
 | `results/weight_shares.csv` | numeric output of the weight-sensitivity analysis |
 | `results/config_used.json` | exact configuration of the reported run |
 | `results/run_meta.jsonl` | per-run metadata: split sizes, class counts, duplicates, label ambiguity, dropped columns |
-| `results/raw/<run>/` | per-sample outputs and attributions, needed only for the attribution figures (not tracked in git; download `results_raw.zip` from the [Releases](https://github.com/AI-XAILab/QXAIF/releases) page and unzip in the repository root) |
+| `results/raw/<run>/` | per-sample outputs and attributions, needed only for the attribution figures (not tracked in git; download `results_raw.zip` from the [Releases](https://github.com/AI-XAILab/Accurate-for-the-Wrong-Reasons-/releases) page and unzip in the repository root) |
 
 ## Repository layout
 
